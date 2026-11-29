@@ -1,6 +1,6 @@
 {
   "languageModel": {
-    "invocationName": "mi colección",
+    "invocationName": "medusa escucha",
     "intents": [
       {
         "name": "ShowLyricsIntent",
